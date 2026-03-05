@@ -5,7 +5,6 @@ Here are some ideas to get you started:
 - 🔭 I’m currently studying Management Information Systems at Yaşar University
 - 🌱 I’m currently learning C
 - ⚡ Fun fact: I love reading books
-
 <br/>
 <h3>Connect with me</h3>
 <br/>
